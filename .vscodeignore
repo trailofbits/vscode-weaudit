@@ -4,6 +4,7 @@
 
 !dist/
 !LICENSE
+!THIRD-PARTY-NOTICES.txt
 !README.md
 !package.json
 !media/*
